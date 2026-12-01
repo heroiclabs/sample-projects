@@ -5,3 +5,10 @@ DefaultImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 81338
+  packageName: Nakama
+  packageVersion: 3.22.0
+  assetPath: Assets/UnityNakamaCloudSave/Packages/Nakama/Editor/SampleScene.unity
+  uploadId: 998482

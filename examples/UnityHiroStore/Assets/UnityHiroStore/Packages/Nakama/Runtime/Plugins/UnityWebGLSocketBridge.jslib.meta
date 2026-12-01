@@ -35,3 +35,10 @@ PluginImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 81338
+  packageName: Nakama
+  packageVersion: 3.22.0
+  assetPath: Assets/UnityHiroStore/Packages/Nakama/Runtime/Plugins/UnityWebGLSocketBridge.jslib
+  uploadId: 998482

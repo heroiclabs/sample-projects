@@ -362,9 +362,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9b4f6e3d2c5a7b8901234567890abcdf, type: 3}
-  m_Name:
+  m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HiroInventory.InventoryViewBehaviour
-  _inventoryItemTemplate: {fileID: 9197481963319205126, guid: 8dd3c785e50de45048715a68169a3967, type: 3}
   _itemIconMappings:
   - itemId: iron_sword
     icon: {fileID: -2124102372771563869, guid: 84f404a0c8b644dbfa668c57f0c3457c, type: 3}
@@ -470,7 +469,7 @@ Transform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 519420032}
   - {fileID: 2121322954}
-  - {fileID: 1350379565}
   - {fileID: 634194746}
+  - {fileID: 519420032}
+  - {fileID: 1350379565}
