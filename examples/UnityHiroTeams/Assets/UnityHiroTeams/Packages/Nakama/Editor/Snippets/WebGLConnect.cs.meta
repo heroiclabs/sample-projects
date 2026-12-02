@@ -9,3 +9,10 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 81338
+  packageName: Nakama
+  packageVersion: 3.22.0
+  assetPath: Assets/UnityHiroTeams/Packages/Nakama/Editor/Snippets/WebGLConnect.cs
+  uploadId: 998482

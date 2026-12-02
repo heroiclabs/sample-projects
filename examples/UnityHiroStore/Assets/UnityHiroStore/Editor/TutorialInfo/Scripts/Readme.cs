@@ -1,7 +1,7 @@
 ﻿using System;
 using UnityEngine;
 
-namespace HiroChallenges.Editor
+namespace HiroStore.Editor
 {
     public class Readme : ScriptableObject
     {

@@ -30,8 +30,8 @@ namespace HiroInventory
             var monitor = NetworkMonitor.Default;
 
             var client = localHost
-                ? new Client("http", "127.0.0.1", 7350, "defaultkey")
-                : new Client(scheme, host, port, serverKey);
+                ? new Client("http", "127.0.0.1", 7350, "defaultkey", UnityWebRequestAdapter.Instance)
+                : new Client(scheme, host, port, serverKey, UnityWebRequestAdapter.Instance);
 
             var env = localHost ? "local" : "heroiclabs";
             var nakamaSystem = new NakamaSystem(logger, client, NakamaAuthorizerFunc(env));

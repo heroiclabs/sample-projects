@@ -58,7 +58,7 @@ namespace NakamaGroups
                 {
                     if (instance == null)
                     {
-                        instance = FindFirstObjectByType<NakamaSingleton>();
+                        instance = FindAnyObjectByType<NakamaSingleton>();
                     }
 
                     if (instance != null) return instance;

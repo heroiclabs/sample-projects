@@ -402,7 +402,7 @@ namespace HiroStore.Tests.Editor
         #region PurchaseItemAsync Tests
 
         [Test]
-        public async Task PurchaseItemAsync_NullItem_ThrowsException()
+        public Task PurchaseItemAsync_NullItem_ThrowsException()
         {
             var ex = Assert.ThrowsAsync<Exception>(async () =>
             {
@@ -410,6 +410,7 @@ namespace HiroStore.Tests.Editor
             });
 
             Assert.IsTrue(ex.Message.Contains("No item selected"));
+            return Task.CompletedTask;
         }
 
         [Test]

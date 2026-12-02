@@ -9,3 +9,10 @@ MonoImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 81338
+  packageName: Nakama
+  packageVersion: 3.22.0
+  assetPath: Assets/UnityNakamaTournaments/Packages/Nakama/Runtime/Satori/UnityWebRequestAdapter.cs
+  uploadId: 998482
