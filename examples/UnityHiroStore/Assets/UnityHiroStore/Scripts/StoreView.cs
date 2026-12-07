@@ -678,7 +678,7 @@ namespace HiroStore
 
             try
             {
-                await Task.Delay(2500, token);
+                await Awaitable.WaitForSecondsAsync(2.5f, token);
                 _toast.style.display = DisplayStyle.None;
             }
             catch (OperationCanceledException)

@@ -31,3 +31,10 @@ PluginImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 81338
+  packageName: Nakama
+  packageVersion: 3.22.0
+  assetPath: Assets/UnityHiroEventLeaderboards/Packages/Nakama/Runtime/Plugins/Nakama.dll
+  uploadId: 998482
